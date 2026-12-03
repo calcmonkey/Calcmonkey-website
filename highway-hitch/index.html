@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Highway Hitch: Free Cartoon Driving Game for iPhone</title>
-<meta name="description" content="Highway Hitch is a free cartoon arcade driving game for iPhone. Steer cars onto a moving truck trailer while dodging traffic, across 500 levels, figure-8 races and tow-truck rescues.">
+<title>Highway Hitch: Free Arcade Driving Game for iPhone, Now with Survival Mode</title>
+<meta name="description" content="Highway Hitch is a free arcade driving game for iPhone: load the trailer while it moves! Play endless Survival Mode, challenge friends, race your crew and climb the leaderboards, plus 500 levels across 14 world cities.">
 <link rel="canonical" href="https://www.calcmonkey.com/highway-hitch/">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#4cc9f0">
 <meta property="og:title" content="Highway Hitch: free cartoon driving game for iPhone">
-<meta property="og:description" content="Steer onto the moving trailer, dodge the traffic, load every car. 500 levels, figure-8 races and tow-truck rescues.">
+<meta property="og:description" content="Load the trailer while it moves! New Survival Mode, crews, leaderboards and friend challenges, plus 500 levels across 14 world cities.">
 <meta property="og:image" content="https://www.calcmonkey.com/assets/highway-hitch/share.jpg">
 <meta property="og:url" content="https://www.calcmonkey.com/highway-hitch/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Highway Hitch","operatingSystem":"iOS","applicationCategory":"GameApplication","description":"A free cartoon arcade driving game for iPhone with 500 levels. Steer cars onto a moving truck trailer while dodging highway traffic, plus figure-8 races, survival rounds and tow-truck rescues.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"installUrl":"https://apps.apple.com/us/app/highway-hitch/id6831794057","downloadUrl":"https://apps.apple.com/us/app/highway-hitch/id6831794057","author":{"@type":"Organization","name":"Calc Monkey LLC","url":"https://www.calcmonkey.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Highway Hitch","operatingSystem":"iOS","applicationCategory":"GameApplication","description":"A free arcade driving game for iPhone: drive up the ramp onto a moving truck trailer while dodging traffic. Endless Survival Mode, friend challenges, multi-player crews, leaderboards, seasonal bonus levels and 500 levels across 14 world cities.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"installUrl":"https://apps.apple.com/us/app/highway-hitch/id6831794057","downloadUrl":"https://apps.apple.com/us/app/highway-hitch/id6831794057","author":{"@type":"Organization","name":"Calc Monkey LLC","url":"https://www.calcmonkey.com/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3e894d27e1da44148ed0e715fde9fe50"}'></script><!-- End Cloudflare Web Analytics -->
@@ -135,69 +135,149 @@ footer a{color:#fff;text-decoration:none;font-weight:800}footer a:hover{color:va
  .surv,.trust{flex-direction:column;text-align:center}
  .road,.modes,.power,.feat{padding:52px 0}
 }
+/* survival + social + world (v1.0.4) */
+.survival{background:linear-gradient(180deg,var(--purple-d),var(--purple));color:#fff;padding:60px 0 70px}
+.survival .banner{width:100%;border-radius:28px;box-shadow:0 10px 0 rgba(0,0,0,.2)}
+.sgrid{display:grid;grid-template-columns:1fr 290px;gap:40px;align-items:center;margin-top:44px}
+.kick{display:inline-block;background:var(--pink);color:#fff;font-weight:900;letter-spacing:.12em;font-size:14px;padding:4px 12px;border-radius:999px;box-shadow:0 4px 0 var(--pink-d)}
+.survival h2.sec{color:var(--yellow);text-shadow:0 5px 0 rgba(0,0,0,.25);margin-top:12px}
+.left{text-align:left!important;margin-left:0!important}
+.ticks{list-style:none;margin-top:18px;display:grid;gap:10px;font-size:18px}
+.ticks li{background:rgba(255,255,255,.12);border-radius:16px;padding:10px 14px}
+.note2{margin-top:14px;background:rgba(0,0,0,.2);border-radius:16px;padding:12px 16px;font-size:16px}
+.social{background:var(--sky);padding:70px 0}
+.social h2.sec{color:#fff;text-shadow:0 5px 0 rgba(32,18,63,.25)}
+.social .lead{color:#173a55}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.card{background:#fff;border-radius:28px;padding:24px;box-shadow:0 8px 0 rgba(32,18,63,.15)}
+.card .ic{font-size:40px;line-height:1}
+.card h3{font-family:'Lilita One',sans-serif;font-weight:400;font-size:26px;color:var(--purple);margin-top:10px}
+.card p{margin-top:8px;color:#3c3460;font-size:16px}
+.bonus{margin-top:22px;background:var(--yellow);border-radius:28px;padding:24px 26px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 8px 0 #d29a00}
+.bonus .ic{font-size:44px;line-height:1}
+.bonus h3{font-family:'Lilita One',sans-serif;font-weight:400;font-size:28px}
+.bonus p{margin-top:6px}.bonus ul{margin:8px 0 0 20px}
+.more3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.more3 .m{background:#fff;border-radius:22px;padding:18px 20px;box-shadow:0 6px 0 var(--grass-d)}
+.more3 b{display:block;font-size:18px;color:var(--purple)}.more3 span{color:#3c3460;font-size:15px}
+.world{background:var(--road);color:#fff;padding:64px 0}
+.world h2.sec{color:var(--yellow)}
+.stops{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.stops span{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 14px;font-weight:800}
+@media (max-width:900px){.sgrid{grid-template-columns:1fr}.cgrid,.more3{grid-template-columns:1fr}.cgrid,.more3{max-width:520px;margin-left:auto;margin-right:auto}}
+@media (max-width:480px){.bonus{flex-direction:column}.survival,.social,.world{padding:52px 0}.ticks{font-size:16px}}
 </style>
 </head>
 <body>
 
 <header class="hero">
   <div class="cloud c1"></div><div class="cloud c2"></div><div class="sun"></div>
-  <div class="wrap bar" style="display:flex"><a href="/">← Calc Monkey</a><a href="/highway-hitch/support/">Support</a></div>
+  <div class="wrap bar" style="display:flex"><a href="/apps/">← Calc Monkey apps</a><a href="/highway-hitch/support/">Support</a></div>
   <div class="wrap">
     <div>
       <h1 class="title disp"><span class="a">HIGHWAY</span><span class="b">HITCH!</span></h1>
-      <p class="tag">Steer onto the moving trailer. Dodge the traffic. Load every car!</p>
-      <p class="sub">A free cartoon arcade driving game for iPhone, with 500 levels, figure-8 races and tow-truck rescues.</p>
+      <p class="tag">Load the trailer while it’s moving!</p>
+      <p class="sub">A free, fast arcade driving game for iPhone. Dodge the traffic, drive up the ramp and fill the trailer, then take on Survival Mode, challenge your friends and race your crew.</p>
       <div class="cta">
         <a class="btn store" href="https://apps.apple.com/us/app/highway-hitch/id6831794057" target="_blank" rel="noopener" aria-label="Download Highway Hitch on the App Store"><span style="font-size:24px">📲</span><span><small>Download on the</small>App Store</span></a>
-        <a class="btn alt" href="#modes">See how it plays ▼</a>
+        <a class="btn alt" href="#survival">What’s new ▼</a>
       </div>
-      <div class="chips"><span class="chip">🆓 Free to play</span><span class="chip">🚚 500 levels</span><span class="chip">🎁 Daily gift</span><span class="chip">📱 iPhone</span></div>
+      <div class="chips"><span class="chip">🆓 Free to play</span><span class="chip">♾️ Survival Mode</span><span class="chip">👥 Crews</span><span class="chip">🏆 Leaderboards</span><span class="chip">🚚 500 levels</span></div>
     </div>
-    <div class="phone"><img src="/assets/highway-hitch/home.webp" alt="Highway Hitch title screen with a truck and trailer on the road and a Play Level 37 button" width="640" height="1302"></div>
+    <div class="phone"><img src="/assets/highway-hitch/home2.webp" alt="Highway Hitch home screen with Play Level 46, Survival Mode, Leaderboards, Crews, Code, Levels, Shop and Daily Gift buttons" width="640" height="1302"></div>
   </div>
 </header>
 
 <section class="road">
   <div class="wrap">
     <h2 class="sec disp">How to play</h2>
-    <p class="lead">A big truck is cruising down the highway with an empty trailer. Your job: get every car on board.</p>
+    <p class="lead">A truck is rolling down the highway with an open trailer. Your job: drive your car up the ramp and onto it while the traffic swerves, brakes and cuts you off.</p>
     <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Steer</h3><p>Slide your car between lanes and line it up behind the moving trailer.</p></div>
-      <div class="step"><div class="n">2</div><h3>Dodge</h3><p>Weave through buses, vans and racers. One bump and it’s a cartoon crash!</p></div>
-      <div class="step"><div class="n">3</div><h3>Hitch!</h3><p>Drive into the green zone behind the trailer to load your car, then do it again with the next car before the clock runs out.</p></div>
+      <div class="step"><div class="n">1</div><h3>Steer</h3><p>Drag to steer and slide into the gaps between cars.</p></div>
+      <div class="step"><div class="n">2</div><h3>Dodge</h3><p>One bump and it’s over, so every car you load feels like a win.</p></div>
+      <div class="step"><div class="n">3</div><h3>Hitch!</h3><p>Drive up the ramp onto the trailer. Fill it before time runs out, then do it again on a harder road.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="survival" id="survival">
+  <div class="wrap">
+    <img class="banner" src="/assets/highway-hitch/survival-banner.webp" alt="Highway Hitch: New Survival Mode, with leaderboards, crews and challenges" width="1600" height="686">
+    <div class="sgrid">
+      <div>
+        <p class="kick">NEW</p>
+        <h2 class="sec disp left">Survival Mode</h2>
+        <p class="lead left">How far can you go? In Survival Mode the highway never ends. Fill trailer after trailer as you travel from city to city, and the road gets wilder the longer you last:</p>
+        <ul class="ticks">
+          <li>🚓 Shake off the police in a real chase</li>
+          <li>💥 Tow wrecks out of the Accident Zone</li>
+          <li>🗑️ Swerve around junk falling off a trash truck</li>
+          <li>🕶️ Hide from black getaway cars in the covered trailer</li>
+          <li>🔑 Grab keys to unlock the trailer in the Key Run</li>
+          <li>🚌 Survive rush hour, speedsters and bus convoys</li>
+        </ul>
+        <div class="note2"><b>❤️❤️❤️ 3 lives per run.</b> Out of lives? Watch a short ad to keep your score and get 3 new hearts, up to two times a run.</div>
+        <div class="note2"><b>🚨 No drafting!</b> If you sit behind the trailer without loading, the police roll up with their siren on.</div>
+      </div>
+      <div class="pphone"><img src="/assets/highway-hitch/survival.webp" alt="Survival Mode: three hearts, a score of 33,691 and Next: Rome in 2 trailers, with a car lining up behind the trailer" loading="lazy" width="640" height="1302"></div>
+    </div>
+  </div>
+</section>
+
+<section class="social">
+  <div class="wrap">
+    <h2 class="sec disp">Play with friends</h2>
+    <p class="lead">Race the same road, beat each other’s scores and brag about it.</p>
+    <div class="cgrid">
+      <article class="card"><div class="ic">🎯</div><h3>Challenge your friends</h3><p>Every Survival run has its own road code. Tap <b>Challenge</b> to send your score to a friend. They paste the message into Highway Hitch and drive the exact same road, trying to beat you.</p><p>Beat a friend’s score and tap <b>Share my win</b> to send them a picture of your victory: your racing name, your score and the score you beat.</p></article>
+      <article class="card"><div class="ic">👥</div><h3>Multi-player crews</h3><p>Start a crew, invite your friends and pick a round length: <b>20 minutes, 1 hour or 1 day</b>. Everyone in the crew races the same road each round. Whoever has the highest score when time runs out gets a 🏆 next to their name for everyone to see.</p><p>The game tells you when a friend just beat your score, so you know it’s time to race again.</p></article>
+      <article class="card"><div class="ic">🏆</div><h3>Leaderboards</h3><p>See the best Survival drivers in the world, the top scores on every road and your crew’s standings.</p><p>You show up under a racing name you pick from a list of fun names, like “🦄 Happy Unicorn 29”, never your real name. Change it any time in Settings, and your old scores update too.</p></article>
+    </div>
+    <div class="bonus"><div class="ic">🎄</div><div><h3>Seasonal Bonus Levels</h3><p>Keep an eye on the menu around the holidays! Highway Hitch adds limited-time Bonus Levels with their own look, music and surprises. You might load presents onto a sleigh, or something else entirely, while the scenery, traffic and roadside decorations change to match the season.</p>
+      <ul><li>Collect special treats on the road for extra coins</li><li>Watch for seasonal surprises that keep you on your toes</li><li>Challenge a friend to beat your bonus score with a special code</li></ul>
+      <p><b>Each Bonus Level is only around for a limited time, so play it while you can!</b></p></div></div>
   </div>
 </section>
 
 <section class="modes" id="modes">
   <div class="wrap">
-    <h2 class="sec disp">Ways to drive</h2>
-    <p class="lead">From London to Japan to New York, every level brings new traffic, new scenery and new ways to play.</p>
+    <h2 class="sec disp">500 levels, lots of ways to play</h2>
     <div class="mgrid">
       <article class="mode"><div class="shot"><img src="/assets/highway-hitch/highway.webp" alt="Highway level: a race car lining up behind a truck trailer with three cars loaded, passing Big Ben" loading="lazy" width="640" height="1302"></div>
-        <div class="txt"><h3>Highway Hitch</h3><p>Load every car onto the moving trailer while dodging highway traffic. Fill all the spots to win.</p></div></article>
-      <article class="mode"><div class="shot"><img src="/assets/highway-hitch/tow.webp" alt="Tow-truck rescue: a tow truck pulling a car toward the tow yard while a broken-down car calls for help" loading="lazy" width="640" height="1302"></div>
-        <div class="txt"><h3>Tow-truck rescues</h3><p>Hook up broken-down cars calling for HELP and haul them to the tow yard.</p></div></article>
-      <article class="mode"><div class="shot"><img src="/assets/highway-hitch/race.webp" alt="Figure-8 race in New York with cars crossing in the middle of the track" loading="lazy" width="640" height="1302"></div>
-        <div class="txt"><h3>Figure-8 races</h3><p>Race around a figure-8 track and time the crossing so you don’t get T-boned.</p></div></article>
+        <div class="txt"><h3>Highway levels</h3><p>Load every car onto the moving trailer without crashing.</p></div></article>
+      <article class="mode"><div class="shot"><img src="/assets/highway-hitch/race2.webp" alt="Figure-8 race in New York, with the crossing in the middle of the track marked" loading="lazy" width="640" height="1302"></div>
+        <div class="txt"><h3>Figure-8 Races</h3><p>Race the other rigs around a figure-8 track, and time the crossing in the middle.</p></div></article>
+      <article class="mode"><div class="shot"><img src="/assets/highway-hitch/tow.webp" alt="Tow Truck Rescue: a tow truck pulling a car toward the tow yard while a broken-down car calls for help" loading="lazy" width="640" height="1302"></div>
+        <div class="txt"><h3>Tow Truck Rescue</h3><p>Hook up broken-down cars and tow them to the tow yard.</p></div></article>
     </div>
-    <div class="surv"><div class="ic">🏁</div><div><h3>Figure-8 survival</h3><p>How long can you last? Keep looping the 8 without crashing.</p></div></div>
+    <div class="more3">
+      <div class="m"><b>🔑 Key Run</b><span>Grab a key to unlock the trailer for every car.</span></div>
+      <div class="m"><b>💥 Figure-8 Pile-Up</b><span>Stay in one piece as the track fills up, then make it to the finish line.</span></div>
+      <div class="m"><b>🏕️ Special levels</b><span>A campground, a farm, a ferret park and a tennis club.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="world">
+  <div class="wrap">
+    <h2 class="sec disp">Drive around the world</h2>
+    <p class="lead">Race past the Eiffel Tower, Big Ben, the Statue of Liberty, Mount Fuji, the Sydney Opera House, the Pyramids and more. There are 14 stops:</p>
+    <div class="stops"><span>🇫🇷 Paris</span><span>🇬🇧 London</span><span>🇺🇸 New York</span><span>🇯🇵 Tokyo</span><span>🇦🇺 Sydney</span><span>🇮🇹 Rome</span><span>🇧🇷 Rio de Janeiro</span><span>🇪🇬 Cairo</span><span>🇦🇪 Dubai</span><span>🇮🇳 Agra</span><span>🇳🇱 Amsterdam</span><span>🇺🇸 San Francisco</span><span>🇲🇽 Mexico City</span><span>🇨🇭 Swiss Alps</span></div>
   </div>
 </section>
 
 <section class="power">
   <div class="wrap">
     <h2 class="sec disp">Power-ups!</h2>
-    <p class="lead">Earn coins as you play, then grab a power-up when a level gets tough. Or watch a short video for a free one.</p>
+    <p class="lead">Grab a power-up when the road gets tough.</p>
     <div class="pgrid">
       <div>
         <div class="pups">
-          <div class="pu shield"><div class="ic">🛡️</div><h3>Shield</h3><p>Saves you from one crash.</p></div>
-          <div class="pu slow"><div class="ic">⏳</div><h3>Slow-Mo</h3><p>Slows all the other cars for 6 seconds. You still zoom at full speed.</p></div>
-          <div class="pu mag"><div class="ic">🧲</div><h3>Magnet</h3><p>Pulls your car straight onto the trailer, and nothing can hit it on the way.</p></div>
-          <div class="pu fly"><div class="ic">✈️</div><h3>Fly</h3><p>Your car sprouts wings! Soar over the traffic and land on the trailer from any side.</p></div>
+          <div class="pu shield"><div class="ic">🛡️</div><h3>Shield</h3><p>Shrug off one crash.</p></div>
+          <div class="pu slow"><div class="ic">⏳</div><h3>Slow-Mo</h3><p>Slow the traffic for a few seconds.</p></div>
+          <div class="pu mag"><div class="ic">🧲</div><h3>Magnet</h3><p>Pull your car straight onto the trailer. <i>Levels only.</i></p></div>
+          <div class="pu fly"><div class="ic">✈️</div><h3>Fly</h3><p>Sprout wings and float over the traffic. <i>Levels only.</i></p></div>
         </div>
-        <p class="pnote">🪙 Coins are earned in the game only. There’s nothing to buy.</p>
       </div>
       <div class="pphone"><img src="/assets/highway-hitch/fly.webp" alt="A pink race car with wings flying over traffic using the Fly power-up" loading="lazy" width="640" height="1302"></div>
     </div>
@@ -206,16 +286,17 @@ footer a{color:#fff;text-decoration:none;font-weight:800}footer a:hover{color:va
 
 <section class="feat">
   <div class="wrap">
-    <h2 class="sec disp" style="color:#fff;text-shadow:0 5px 0 rgba(32,18,63,.25)">Built for quick fun</h2>
+    <h2 class="sec disp" style="color:#fff;text-shadow:0 5px 0 rgba(32,18,63,.25)">Free to play</h2>
+    <p class="lead" style="color:#173a55">Earn coins by playing, and spend them on power-ups.</p>
     <div class="fgrid">
-      <div class="f"><div class="big">500</div><h3>Levels</h3><p>New cities and trickier traffic as you go.</p></div>
-      <div class="f"><div class="emo">⭐</div><h3>Earn stars</h3><p>Collect stars on every level and keep your win streak alive.</p></div>
+      <div class="f"><div class="emo">⚡</div><h3>Fast finishes</h3><p>Fill the trailer quickly for bonus coins.</p></div>
+      <div class="f"><div class="emo">😬</div><h3>Close calls &amp; combos</h3><p>Squeeze through tight gaps and chain your moves.</p></div>
+      <div class="f"><div class="emo">🔥</div><h3>Win streaks</h3><p>Keep winning to keep the coins coming.</p></div>
       <div class="f"><div class="emo">🎁</div><h3>Daily gift</h3><p>Come back every day for a free gift.</p></div>
-      <div class="f"><div class="emo">😄</div><h3>Fun for everyone</h3><p>Bright cartoon cars. The worst that happens is a puff of smoke.</p></div>
     </div>
-    <div class="trust"><div class="ic">🔒</div><div><b>No sign-up, no personal info.</b> There are no accounts, and your progress stays on your phone. Ads are optional reward videos and the occasional ad between levels, and they’re non-personalized. <a href="/highway-hitch/privacy/">Read the privacy policy</a>.</div></div>
+    <div class="trust"><div class="ic">🔒</div><div><b>No account or sign-in.</b> Your progress is saved on your phone, and on leaderboards you appear under a fun racing name, never your real name. You can also watch an optional short ad for coins or power-ups. <a href="/highway-hitch/privacy/">Read the privacy policy</a>.</div></div>
     <div class="final">
-      <p class="disp">Ready to hitch a ride?</p>
+      <p class="disp">Buckle up and hitch a ride! 🚚</p>
       <div class="cta"><a class="btn store" href="https://apps.apple.com/us/app/highway-hitch/id6831794057" target="_blank" rel="noopener" aria-label="Download Highway Hitch on the App Store"><span style="font-size:24px">📲</span><span><small>Download on the</small>App Store</span></a><a class="btn alt" href="/highway-hitch/support/">Questions? Get help</a></div>
     </div>
   </div>
