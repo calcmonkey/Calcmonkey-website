@@ -69,7 +69,7 @@ PAGES = [
              ('Tangent Hunter and Area Hunter','Discover derivatives by tilting tangent lines, and integrals by stacking rectangles under curves.',None)],
     ld=dict(level='Grade 7 – College', kind='Game', about=['Algebra','Geometry','Derivatives','Integrals'])),
 ]
-NAV = [('Free math games for kids','/kids-math-games/'),('Math help','/math-help/'),('Math solvers','/math-solvers/'),('Math games for teens','/math-games-for-teens/'),('Mobile apps','/apps/'),('Contact','/contact/'),('Privacy','/privacy/')]
+NAV = [('Free math games for kids','/kids-math-games/'),('Math help','/math-help/'),('Math solvers','/math-solvers/'),('Math games for teens','/math-games-for-teens/'),('Mobile apps','/apps/'),('YouTube','https://www.youtube.com/@CalcMonkey-LLC'),('Contact','/contact/'),('Privacy','/privacy/')]
 
 SEO_CSS = """<style>
 html,body{margin:0;padding:0}body{background:#f4f8ff;padding:16px 12px 24px}@media(max-width:560px){body{padding:8px 6px 16px}}
@@ -101,7 +101,7 @@ html,body{margin:0;padding:0}body{background:#f4f8ff;padding:16px 12px 24px}@med
 
 def ldjson(pg):
     url = SITE + pg['path']
-    org = {"@type":"Organization","@id":SITE+"/#org","name":"Calc Monkey LLC","url":SITE+"/","logo":SITE+"/assets/calcmonkey-app-icon.png","email":"info@calcmonkey.com","description":"Calc Monkey LLC makes mobile and desktop apps, including free math games and math help."}
+    org = {"@type":"Organization","@id":SITE+"/#org","name":"Calc Monkey LLC","url":SITE+"/","logo":SITE+"/assets/calcmonkey-app-icon.png","email":"info@calcmonkey.com","sameAs":["https://www.youtube.com/@CalcMonkey-LLC"],"description":"Calc Monkey LLC makes mobile and desktop apps, including free math games and math help."}
     if pg['ld'] == 'home':
         graph = [org, {"@type":"WebSite","@id":SITE+"/#site","name":"CalcMonkey","url":SITE+"/","publisher":{"@id":SITE+"/#org"},"inLanguage":"en"}]
     else:
@@ -134,7 +134,7 @@ def esc(s): return s.replace('&','&amp;').replace('"','&quot;').replace('<','&lt
 def page(pg):
     url = SITE + pg['path']
     items = ''.join('<li><h2>' + (f'<a href="{l}">{esc(t)}</a>' if l else esc(t)) + f'</h2><p>{esc(d)}</p></li>' for t,d,l in pg['bullets'])
-    nav = ''.join(f'<a href="{h}">{t}</a>' for t,h in NAV if h != pg['path'])
+    nav = ''.join(f'<a href="{h}"' + (' target="_blank" rel="noopener"' if h.startswith('http') else '') + f'>{t}</a>' for t,h in NAV if h != pg['path'])
     if pg['path'] != '/': nav = '<a href="/">CalcMonkey home</a>' + nav
     seo = f'<section class="seo"><h1>{esc(pg["h"])}</h1><p>{esc(pg["intro"])}</p><ul>{items}</ul>{browse() if pg['path'] in ('/','/kids-math-games/') else ''}<nav aria-label="More from CalcMonkey">{nav}</nav><small>© {datetime.date.today().year} Calc Monkey LLC · Free math games &amp; step-by-step math help</small></section>'
     app = app_markup(pg)
@@ -182,7 +182,7 @@ def landing(pg):
     std = ''.join(f'<li><b>{esc(c)}</b> {esc(t)}</li>' for c,t in pg['std'])
     faq = ''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q,a in pg['faq'])
     crumbs = f'<p class="crumbs"><a href="/">CalcMonkey</a> › <a href="/kids-math-games/">Kids math games</a> › {esc(pg["crumb"])}</p>'
-    nav = ''.join(f'<a href="{h}">{t}</a>' for t,h in NAV)
+    nav = ''.join(f'<a href="{h}"' + (' target="_blank" rel="noopener"' if h.startswith('http') else '') + f'>{t}</a>' for t,h in NAV)
     seo = (f'<section class="seo lp">{crumbs}<h1>{esc(pg["h"])}</h1><p>{esc(pg["intro"])}</p>'
            f'<h2>Games on this page</h2><ul class="games">{games}</ul>{more}'
            f'<div class="cols"><div><h2>What kids practice</h2><ul class="dots">{learn}</ul></div>'
